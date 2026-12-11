@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Copa do Mundo Feminina 2027 | Palpites</title>
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <header class="cabecalho">
+    <div class="container cabecalho__conteudo">
+      <a class="marca" href="index.html">Copa Feminina 2027</a>
+      <nav aria-label="Navegação principal">
+        <ul class="navegacao__lista">
+          <li><a class="navegacao__link" href="index.html">Início</a></li>
+          <li><a class="navegacao__link" href="selecoes.html">Seleções</a></li>
+          <li><a class="navegacao__link" href="jogos.html">Jogos</a></li>
+          <li><a class="navegacao__link navegacao__link--ativo" href="palpites.html">Palpites</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="principal container">
+    <section class="secao" aria-labelledby="titulo-palpites">
+      <h1 id="titulo-palpites" class="secao__titulo">Envie o seu palpite</h1>
+      <p class="destaque__texto">Preencha os campos abaixo para registrar a sua previsão para uma partida.</p>
+
+      <form class="formulario" action="#" method="post">
+        <div class="campo">
+          <label for="nome">Seu nome</label>
+          <input id="nome" name="nome" type="text" placeholder="Digite seu nome" required />
+        </div>
+
+        <div class="campo">
+          <label for="partida">Partida</label>
+          <select id="partida" name="partida" required>
+            <option value="">Selecione um jogo</option>
+            <option value="jogo-01">Jogo 01 — Fase de Grupos</option>
+            <option value="jogo-02">Jogo 02 — Fase de Grupos</option>
+            <option value="jogo-03">Jogo 03 — Fase de Grupos</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="placar">Palpite de placar</label>
+          <input id="placar" name="placar" type="text" placeholder="Ex.: 2 x 1" required />
+        </div>
+
+        <button class="botao" type="submit">Registrar palpite</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container">
+      <p>Copa do Mundo Feminina 2027 — Projeto desenvolvido por Luiza Karollaynne França dos Santos.</p>
+    </div>
+  </footer>
+</body>
+</html>
